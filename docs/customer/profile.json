@@ -1,0 +1,96 @@
+{
+  "profile": {
+    "companyName": "浙江君安检测有限公司",
+    "shortName": "君安检测",
+    "isListed": false,
+    "stockCode": "",
+    "website": "",
+    "industry": "检测认证",
+    "subIndustry": "第三方检测/计量校准/环境监测（推测）",
+    "scale": "中小型企业（推测）",
+    "mainBusiness": "检测认证服务（根据名称推测：可能涉及环境检测、食品检测、计量校准、安全检测等领域）",
+    "products": [],
+    "targetCustomers": [],
+    "businessModel": "B2B 检测服务",
+    "rating": "",
+    "tags": ["信息受限", "待验证", "检测行业"],
+
+    "summary": "民企 · 检测认证 · 中小规模 · 信息有限",
+
+    "registration": {
+      "foundedDate": "",
+      "registeredCapital": "",
+      "paidInCapital": "",
+      "ownershipType": "有限责任公司（民企）",
+      "branches": {
+        "count": "",
+        "locations": []
+      },
+      "legalRisks": "",
+      "operatingAnomalies": "",
+      "penalties": "",
+      "summary": "无法获取工商信息（搜索工具暂时不可用）"
+    },
+
+    "policyAnalysis": {
+      "isSpecialized": false,
+      "isDigitalTransformation": false,
+      "isESG": false,
+      "isHighTech": false,
+      "policySupportLevel": "",
+      "leverageStrategy": ""
+    },
+
+    "timing": {
+      "currentPhase": "",
+      "evidence": "",
+      "entryStrategy": ""
+    },
+
+    "creditRisk": {
+      "legalRisk": "",
+      "operationalRisk": "",
+      "creditRating": "",
+      "warnings": [],
+      "salesAdvice": ""
+    },
+
+    "organization": {
+      "type": "民营企业",
+      "decisionChain": "预计决策链条较短（中小企业特征）",
+      "keyPersons": [],
+      "salesStrategy": ""
+    },
+
+    "strategy": {
+      "phase": "",
+      "growthStage": "",
+      "competitivePosition": "",
+      "digitalMaturity": "",
+      "analysisPath": "Path B（信息有限）",
+      "informationQuality": "低",
+      "expansionSignals": [],
+      "contractionSignals": [],
+      "riskSignals": []
+    },
+
+    "techStack": {
+      "current": [],
+      "inferred": ["推测：LIMS系统（检测行业常用）+ Excel + 财务软件"],
+      "maturity": "",
+      "direction": ""
+    },
+
+    "keyMetrics": [],
+
+    "metadata": {
+      "createdAt": "2026-03-13",
+      "updatedAt": "2026-03-13",
+      "createdBy": "AI",
+      "version": "1.0",
+      "sources": [],
+      "confidence": 20,
+      "note": "基于企业名称有限推断，外部搜索工具暂时不可用，建议销售实地拜访获取详细信息"
+    }
+  }
+}
